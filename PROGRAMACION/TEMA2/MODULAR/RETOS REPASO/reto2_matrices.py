@@ -9,11 +9,12 @@ def crearMatriz(numero):
 
 def crearTabla(n):
     lista = crearMatriz(n)
-    for i in range (len(lista)):
-        if lista[i] == 1:
-            fila2 = n*(1+i)
-            lista.append(fila2)
-    return lista
+    resultado = []
+    for i in lista:
+        while len(resultado)< len(lista):
+            resultado = i*n
+            lista.append(resultado)
+    return resultado
 #terminar        
             
         
