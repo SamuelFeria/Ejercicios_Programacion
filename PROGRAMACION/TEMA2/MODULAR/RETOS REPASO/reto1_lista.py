@@ -5,7 +5,7 @@ def pintarMenu(opcion):
     print("Pulsa [C] para ¿?: ")
     print("Pulsa [Z] para salir: ")
 
-def añadirCacion(titulo,segundos):
+def anhadirCacion(titulo,segundos):
      listaTitulos =[]
      listaDuraciones = []
      titulo = input("Introduce el titulo de una cancion: ")
@@ -18,17 +18,20 @@ def añadirCacion(titulo,segundos):
 opcion=""
 menu = pintarMenu(opcion)
 print(menu)
+opcion = input("Introduce una opcion: ").upper()
 
 listaTitulos = []
 listaDuraciones = []
 while opcion != "Z":
     match opcion:
             case "A":
-                añadir = añadirCancion(titulo,segundos)
+                anhadir = anhadirCancion(titulo,segundos)
                 print()
             case "B":
               print()
             case "C":
               print()
             case _:
-                print("Fin")
+                print("Opcion Incorrecta")
+    print(menu)
+    opcion = input("Introduce una opcion: ").upper()
