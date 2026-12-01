@@ -12,7 +12,7 @@ def crearTabla(n):
     resultado = []
     for i in lista:
         while len(resultado)< len(lista):
-            resultado = i*n
+            resultado.append(i*n)
             lista.append(resultado)
     return resultado
 #terminar        
